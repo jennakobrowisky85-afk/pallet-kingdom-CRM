@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import { DragDropContext, DropResult } from '@hello-pangea/dnd';
-import { Lead, STAGES } from '@/lib/sheets';
+import { Lead, STAGES } from '@/lib/types';
 import Column from './Column';
 import LeadDetailModal from './LeadDetailModal';
 
