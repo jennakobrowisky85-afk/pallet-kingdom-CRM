@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, useEffect } from 'react';
-import { Lead } from '@/lib/sheets';
+import { Lead } from '@/lib/types';
 
 export default function LeadDetailModal({
   lead,
