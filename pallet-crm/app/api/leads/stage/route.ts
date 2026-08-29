@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { updateStage, STAGES } from '@/lib/sheets';
+import { STAGES } from '@/lib/types';
 
 export async function POST(req: Request) {
   try {
