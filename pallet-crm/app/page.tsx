@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useState, useCallback } from 'react';
-import { Lead } from '@/lib/sheets';
+import { Lead } from '@/lib/types';
 import Board from '@/components/Board';
 
 export default function Home() {
