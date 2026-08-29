@@ -1,7 +1,7 @@
 'use client';
 
 import { Droppable } from '@hello-pangea/dnd';
-import { Lead } from '@/lib/sheets';
+import { Lead } from '@/lib/types';
 import LeadCard from './LeadCard';
 
 export default function Column({
