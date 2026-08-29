@@ -1,7 +1,7 @@
 'use client';
 
 import { Draggable } from '@hello-pangea/dnd';
-import { Lead } from '@/lib/sheets';
+import { Lead } from '@/lib/types';
 
 function daysSince(dateStr: string): number | null {
   if (!dateStr) return null;
